@@ -1,0 +1,153 @@
+/* ========================================
+   TABLETS
+======================================== */
+
+@media (max-width: 900px) {
+
+    .nav-menu {
+        gap: 16px;
+    }
+
+    .nav-link {
+        font-size: 14px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ========================================
+   MOBILE NAVIGATION
+======================================== */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        min-height: 68px;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 3;
+    }
+
+    .nav-cta {
+        margin-left: auto;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        padding: 15px 5%;
+        background: #14171C;
+        border-bottom: 1px solid #252A33;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu li {
+        border-bottom: 1px solid #252A33;
+    }
+
+    .nav-menu li:last-child {
+        border-bottom: none;
+    }
+
+    .nav-link {
+        display: block;
+        padding: 13px 0;
+        font-size: 14px;
+    }
+
+    .MySelf {
+        min-height: auto;
+        padding: 100px 0;
+    }
+
+    .MySelf h1 {
+        letter-spacing: -1px;
+    }
+
+    .section {
+        padding: 75px 0;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE PHONES
+======================================== */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 88%;
+    }
+
+    .nav-cta {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .MySelf h1 {
+        font-size: 38px;
+    }
+
+    .MySelf-description {
+        font-size: 15px;
+    }
+
+    .MySelf-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image {
+        height: 210px;
+    }
+
+    .project-info {
+        padding: 20px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .back-to-top {
+        right: 15px;
+        bottom: 15px;
+    }
+}
