@@ -87,6 +87,42 @@ document.addEventListener("click", function (event) {
 
 });
 
+/* ========================================
+   3. ACTIVE NAVIGATION LINK
+======================================== */
+
+const sections = document.querySelectorAll("section[id]");
+
+window.addEventListener("scroll", function () {
+
+    let current = "home";
+
+    sections.forEach(function (section) {
+
+        const sectionTop = section.offsetTop;
+
+        if (window.scrollY >= sectionTop - 150) {
+
+            current = section.getAttribute("id");
+
+        }
+
+    });
+
+    navLinks.forEach(function (link) {
+
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + current) {
+
+            link.classList.add("active");
+
+        }
+
+    });
+
+});
+
 
 /* ========================================
    3. BACK TO TOP BUTTON
